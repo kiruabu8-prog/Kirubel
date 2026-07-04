@@ -1,0 +1,8 @@
+{
+  "name": "Football Insights & Predictions",
+  "description": "Daily football insights, match previews, and data-driven predictions with a focus on long-term consistency.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
